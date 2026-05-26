@@ -5,8 +5,8 @@ Team Name: Trinity
 
 ## Team Members
 - [@Utkrisht Singh](https://github.com/utkrisht5)
-- [@Shubham Sahay](https://github.com/thegeekypenguin)
 - [@Ankita Kumari](https://github.com/Ankita-21)
+- [@Shubham Sahay](https://github.com/thegeekypenguin)
 
 ## Proposed Features
 - Login/SignUp
